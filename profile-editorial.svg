@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="282" viewBox="0 0 960 282" role="img" aria-labelledby="title desc">
+<title id="title">Priyanshu Tiwari, independent engineering portfolio</title><desc id="desc">Minimal black and silver editorial banner.</desc>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#17191b"/><stop offset=".68" stop-color="#0b0c0d"/><stop offset="1" stop-color="#202225"/></linearGradient><linearGradient id="metal" x1="0" x2="1" y1="0" y2=".9"><stop stop-color="#eeefee"/><stop offset=".47" stop-color="#9d9f9f"/><stop offset=".73" stop-color="#e8e9e6"/><stop offset="1" stop-color="#55585a"/></linearGradient><pattern id="fine" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5 5 0" stroke="#c8c8c8" stroke-opacity=".03"/></pattern></defs>
+<rect x=".5" y=".5" width="959" height="281" rx="10" fill="url(#bg)" stroke="#5d5f60"/>
+<rect width="960" height="282" rx="10" fill="url(#fine)"/>
+<path d="M29 25h902M29 255h902" stroke="#7b7c7d" stroke-opacity=".42"/>
+<g font-family="monospace" font-size="11" letter-spacing="2.3" fill="#adadad"><text x="30" y="49">PORTFOLIO / PDS—37</text><text x="930" y="49" text-anchor="end">INDIA · MMXXVII</text></g>
+<text x="31" y="130" fill="#f3f2ee" font-family="Georgia, Times New Roman, serif" font-size="60" letter-spacing="-2.9">Priyanshu Tiwari</text>
+<text x="34" y="166" fill="#c7c9c8" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing=".2">Cybersecurity  /  AI Security  /  Data Analytics</text>
+<text x="35" y="208" fill="#aaaead" font-family="monospace" font-size="12" letter-spacing="1.35">DESIGN SECURE. VALIDATE RIGOROUSLY.</text>
+<g transform="translate(742 59)" fill="none" stroke="url(#metal)">
+<circle cx="84" cy="84" r="82" stroke-width=".7" opacity=".34"/><circle cx="84" cy="84" r="62" stroke-width=".7" opacity=".32"/><circle cx="84" cy="84" r="42" stroke-width=".7" opacity=".27"/><path d="M-7 84h182M84-7v182" opacity=".28" stroke-width=".7"/>
+<path d="M22 119 80 20h19l57 99h-21L89 39l-47 80z" stroke-width="1.5"/><path d="M50 119h77M52 94h72" opacity=".75" stroke-width=".8"/><path d="M22 129h134" stroke-width="2"/>
+<circle cx="84" cy="2" r="3" fill="#e2e2e2" stroke="none"/><circle cx="166" cy="84" r="2" fill="#c3c3c3" stroke="none"/>
+</g>
+<text x="30" y="272" fill="#969997" font-family="monospace" font-size="9.5" letter-spacing="1.2">B.TECH CSE  ·  GL BAJAJ  ·  CLASS OF 2027</text>
+<text x="931" y="272" text-anchor="end" fill="#969997" font-family="monospace" font-size="9.5" letter-spacing="1.2">SECURITY ENGINEERING / 01</text>
+</svg>

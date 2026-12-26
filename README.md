@@ -1,4 +1,4 @@
-![Priyanshu Tiwari | Cybersecurity, AI Security, Data Analytics](./profile-header.svg)
+![Priyanshu Tiwari | Cybersecurity, AI Security, Data Analytics](./profile-editorial.svg)
 
 <p align="center">
   <a href="https://priyanshut.dev"><b>PORTFOLIO</b></a> &nbsp; / &nbsp;

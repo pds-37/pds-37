@@ -2,7 +2,6 @@
 
 <p align="center">
   <a href="https://priyanshut.dev"><img width="174" alt="PORTFOLIO" src="./nav-portfolio.svg"></a>
-  <a href="https://guardianos-demo.onrender.com/demo/"><img width="174" alt="LIVE DEMO" src="./nav-demo.svg"></a>
   <a href="https://www.linkedin.com/in/priyanshu-tiwari-pds37/"><img width="174" alt="LINKEDIN" src="./nav-linkedin.svg"></a>
   <a href="mailto:work.priyanshu37@gmail.com"><img width="174" alt="CONTACT" src="./nav-contact.svg"></a>
 </p>
@@ -14,11 +13,13 @@ I am a final-year B.Tech CSE student specializing in cybersecurity, graduating i
 ## Selected work
 
 <p align="center">
-  <a href="https://github.com/pds-37/Guardian-Os"><img width="48%" alt="GuardianOS: AI agent authorization. 26 synthetic cases; unauthorized mock executions reduced from 11 to 0." src="./obsidian-guardianos.svg"></a>
+  <a href="https://guardianos-demo.onrender.com/demo/"><img width="48%" alt="GuardianOS: AI agent authorization. 26 synthetic cases; unauthorized mock executions reduced from 11 to 0." src="./demo-guardianos.svg"></a>
   <a href="https://github.com/pds-37/osprey"><img width="48%" alt="Osprey: software supply-chain security and evidence-driven vulnerability triage" src="./obsidian-osprey.svg"></a>
-  <a href="https://github.com/pds-37/Hash-Guard"><img width="48%" alt="HashGuard: digital evidence integrity and chain of custody" src="./obsidian-hashguard.svg"></a>
-  <a href="https://github.com/pds-37/SwasthaParivar"><img width="48%" alt="SwasthaParivar: secure health records and role-based access control" src="./obsidian-swastha.svg"></a>
+  <a href="https://hash-guard-ecru.vercel.app/"><img width="48%" alt="HashGuard: digital evidence integrity and chain of custody" src="./demo-hashguard.svg"></a>
+  <a href="https://swastha-parivar-ten.vercel.app/"><img width="48%" alt="SwasthaParivar: secure health records and role-based access control" src="./demo-swastha.svg"></a>
 </p>
+
+<sub>Source code: <a href="https://github.com/pds-37/Guardian-Os">GuardianOS</a> · <a href="https://github.com/pds-37/osprey">Osprey</a> · <a href="https://github.com/pds-37/Hash-Guard">HashGuard</a> · <a href="https://github.com/pds-37/SwasthaParivar">SwasthaParivar</a></sub>
 
 ### GuardianOS / evidence in action
 

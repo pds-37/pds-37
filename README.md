@@ -1,4 +1,4 @@
-![Priyanshu Tiwari | Cybersecurity, AI Security, Data Analytics](./profile-editorial.svg)
+![Priyanshu Tiwari | Cybersecurity, AI Security, Data Analytics](./profile-obsidian.svg)
 
 <p align="center">
   <a href="https://priyanshut.dev"><b>PORTFOLIO</b></a> &nbsp; / &nbsp;
@@ -14,10 +14,10 @@ I am a final-year B.Tech CSE student specializing in cybersecurity, graduating i
 ## Selected work
 
 <p align="center">
-  <a href="https://github.com/pds-37/Guardian-Os"><img width="48%" alt="GuardianOS: AI agent authorization. 26 synthetic cases; unauthorized mock executions reduced from 11 to 0." src="./guardianos-card.svg"></a>
-  <a href="https://github.com/pds-37/osprey"><img width="48%" alt="Osprey: software supply-chain security and evidence-driven vulnerability triage" src="./osprey-card.svg"></a>
-  <a href="https://github.com/pds-37/Hash-Guard"><img width="48%" alt="HashGuard: digital evidence integrity and chain of custody" src="./hashguard-card.svg"></a>
-  <a href="https://github.com/pds-37/SwasthaParivar"><img width="48%" alt="SwasthaParivar: secure health records and role-based access control" src="./swastha-card.svg"></a>
+  <a href="https://github.com/pds-37/Guardian-Os"><img width="48%" alt="GuardianOS: AI agent authorization. 26 synthetic cases; unauthorized mock executions reduced from 11 to 0." src="./obsidian-guardianos.svg"></a>
+  <a href="https://github.com/pds-37/osprey"><img width="48%" alt="Osprey: software supply-chain security and evidence-driven vulnerability triage" src="./obsidian-osprey.svg"></a>
+  <a href="https://github.com/pds-37/Hash-Guard"><img width="48%" alt="HashGuard: digital evidence integrity and chain of custody" src="./obsidian-hashguard.svg"></a>
+  <a href="https://github.com/pds-37/SwasthaParivar"><img width="48%" alt="SwasthaParivar: secure health records and role-based access control" src="./obsidian-swastha.svg"></a>
 </p>
 
 ### GuardianOS / evidence in action

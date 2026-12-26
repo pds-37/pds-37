@@ -1,10 +1,10 @@
 ![Priyanshu Tiwari | Cybersecurity, AI Security, Data Analytics](./profile-obsidian.svg)
 
 <p align="center">
-  <a href="https://priyanshut.dev"><b>PORTFOLIO</b></a> &nbsp; / &nbsp;
-  <a href="https://guardianos-demo.onrender.com/demo/"><b>LIVE DEMO</b></a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/priyanshu-tiwari-pds37/"><b>LINKEDIN</b></a> &nbsp; / &nbsp;
-  <a href="mailto:work.priyanshu37@gmail.com"><b>CONTACT</b></a>
+  <a href="https://priyanshut.dev"><img width="174" alt="PORTFOLIO" src="./nav-portfolio.svg"></a>
+  <a href="https://guardianos-demo.onrender.com/demo/"><img width="174" alt="LIVE DEMO" src="./nav-demo.svg"></a>
+  <a href="https://www.linkedin.com/in/priyanshu-tiwari-pds37/"><img width="174" alt="LINKEDIN" src="./nav-linkedin.svg"></a>
+  <a href="mailto:work.priyanshu37@gmail.com"><img width="174" alt="CONTACT" src="./nav-contact.svg"></a>
 </p>
 
 I am a final-year B.Tech CSE student specializing in cybersecurity, graduating in July 2027. My work explores the intersection of AI-agent security, software assurance, and data-driven engineering.

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="166" viewBox="0 0 480 166" role="img" aria-labelledby="t"><title id="t">SWASTHAPARIVAR | Secure health records | RBAC · structured data · AI summaries</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#202225"/><stop offset=".72" stop-color="#101214"/><stop offset="1" stop-color="#16191b"/></linearGradient></defs>
+<rect x=".5" y=".5" width="479" height="165" rx="10" fill="url(#bg)" stroke="#737678"/>
+<path d="M19 32H461M19 127H461" stroke="#909395" stroke-opacity=".27"/>
+<text x="19" y="22" font-size="10.5" font-family="monospace" fill="#bcbfbe" letter-spacing="1.8">PROJECT / 04</text>
+<text x="461" y="22" font-size="10.5" text-anchor="end" font-family="monospace" fill="#bcbfbe" letter-spacing="1.4">REPOSITORY ↗</text>
+<text x="19" y="67" font-size="26" font-weight="600" font-family="Georgia, Times New Roman, serif" fill="#eeefeb" letter-spacing="-1.2">SWASTHAPARIVAR</text>
+<text x="19" y="95" font-size="15" font-family="Arial, Helvetica, sans-serif" fill="#c4c6c6">Secure health records</text>
+<text x="19" y="149" font-size="12" font-family="monospace" fill="#d9dad7">RBAC · structured data · AI summaries</text>
+<g stroke="#b5b9ba" stroke-width="1.3" fill="none" transform="translate(383 47) scale(.86)" stroke-linecap="round" stroke-linejoin="round"><path d="M10 37h17l7-16 10 32 7-16h16"/><rect x="4" y="5" width="70" height="66" rx="12"/></g></svg>

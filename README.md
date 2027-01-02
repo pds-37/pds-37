@@ -1,12 +1,14 @@
 ![Priyanshu Tiwari | Cybersecurity, AI Security, Data Analytics](./profile-obsidian.svg)
 
 <p align="center">
-  <a href="https://priyanshut.dev"><img width="174" alt="PORTFOLIO" src="./nav-portfolio.svg"></a>
+  <a href="https://www.priyanshut.dev/"><img width="174" alt="PORTFOLIO" src="./nav-portfolio.svg"></a>
   <a href="https://www.linkedin.com/in/priyanshu-tiwari-pds37/"><img width="174" alt="LINKEDIN" src="./nav-linkedin.svg"></a>
   <a href="mailto:work.priyanshu37@gmail.com"><img width="174" alt="CONTACT" src="./nav-contact.svg"></a>
 </p>
 
 I am a final-year B.Tech CSE student specializing in cybersecurity, graduating in July 2027. My work explores the intersection of AI-agent security, software assurance, and data-driven engineering.
+
+[Priyanshu Tiwari's portfolio (MrPds)](https://www.priyanshut.dev/) includes my security engineering case studies, published research, qualifications and coding experience.
 
 **Open to cybersecurity, AI security, GRC, and data analytics opportunities.**
 
@@ -70,4 +72,4 @@ Hospital information-system modules, role-based authentication, secure routes, R
 
 ---
 
-<sub>Greater Noida, India · Open to remote opportunities and relocation across India · <a href="https://priyanshut.dev">priyanshut.dev</a></sub>
+<sub>Greater Noida, India · Open to remote opportunities and relocation across India · <a href="https://www.priyanshut.dev/">priyanshut.dev</a></sub>
